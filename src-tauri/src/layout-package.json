@@ -1,0 +1,5 @@
+{
+  "schema": 1,
+  "version": 1,
+  "css": "main { --thread-content-margin: 8px !important; --thread-content-max-width: 100% !important; } main article { padding-inline: 8px !important; } main [data-message-author-role] { font-size: 14px !important; line-height: 1.5 !important; } main [role=\"tablist\"] { margin-block: 4px !important; } header button.text-mode-toggle-primary, button[aria-label^=\"Change icon and color for \"], button[aria-label=\"Project actions\"] { display:none !important; }\n"
+}

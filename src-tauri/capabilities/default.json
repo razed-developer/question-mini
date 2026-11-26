@@ -1,0 +1,10 @@
+{
+  "identifier": "local-settings",
+  "description": "Trusted local settings only",
+  "windows": [
+    "main"
+  ],
+  "permissions": [
+    "core:default"
+  ]
+}
