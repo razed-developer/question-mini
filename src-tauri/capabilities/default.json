@@ -2,9 +2,15 @@
   "identifier": "local-settings",
   "description": "Trusted local settings only",
   "windows": [
-    "main"
+    "main",
+    "panel-settings",
+    "panel-help"
   ],
   "permissions": [
     "core:default"
+  ],
+  "webviews": [
+    "toolbar",
+    "notepad"
   ]
 }

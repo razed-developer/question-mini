@@ -8,3 +8,5 @@ src-tauri/gen/schemas/
 *.pem
 *.secret
 layout-envelope.json
+
+layout-envelope*.json

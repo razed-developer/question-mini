@@ -1,1 +1,26 @@
-main { --thread-content-margin: 8px !important; --thread-content-max-width: 100% !important; } main article { padding-inline: 8px !important; } main [data-message-author-role] { font-size: 14px !important; line-height: 1.5 !important; } main [role="tablist"] { margin-block: 4px !important; } header button.text-mode-toggle-primary, button[aria-label^="Change icon and color for "], button[aria-label="Project actions"] { display:none !important; }
+main { --thread-content-margin: 8px !important; --thread-content-max-width: 100% !important; } main article { padding-inline: 8px !important; } main [data-message-author-role] { font-size: 14px !important; line-height: 1.5 !important; } main [role="tablist"] { margin-block: 4px !important; } button[aria-label^="Change icon and color for "], button[aria-label="Project actions"] { display:none !important; }
+
+/* Hide the whole mode switcher rather than leaving an empty pill. */
+header :is(div,nav,[role="group"],[role="tablist"]):has(> button.text-mode-toggle-primary):has(> button:not(.text-mode-toggle-primary)) { display:none !important; }
+header button.text-mode-toggle-primary, header button[aria-label="Chat"], header button[aria-label="Work"], button[data-testid="open-sidebar-button"], button[data-testid="close-sidebar-button"], button[aria-label="Open sidebar"], button[aria-label="Close sidebar"], button[aria-label="Toggle sidebar"], button[data-testid="share-chat-button"], button[aria-label="Share"], button[aria-label="Share project"], button[aria-label="Share chat"] { display:none !important; }
+
+/* Native navigation is replaced by the trusted Question Mini toolbar. */
+#thread-header, header[data-testid="conversation-header"], header:has(button[data-testid="open-sidebar-button"]), header:has(button[data-testid="close-sidebar-button"]) { display:none !important; }
+
+/* Conversation header variants */
+#page-header, [data-testid="thread-header"], [data-testid="conversation-header"] { display:none !important; }
+
+/* Verified app-shell header from live DOM inspection. */
+header[data-app-shell-titlebar="true"] { display:none !important; }
+
+/* Project overview: retain composer and chat list. */
+main [role="tablist"] [role="tab"]:not(:first-child), main [role="tab"][aria-controls*="sources" i], main button[data-testid*="share-project"], main button[aria-label*="share project" i] {display:none !important;}
+main :is(h1,h2):has(+ button[aria-label*="share" i]), main :is(h1,h2):has(+ div button[aria-label*="share" i]) {visibility:hidden !important;}
+main :is(h1,h2) + :is(button[aria-label*="share" i],div:has(>button[aria-label*="share" i])) {visibility:hidden !important;}
+
+/* Hide project overview tab strip, retaining its selected panel. */
+main [role="tablist"]:has([role="tab"][aria-selected="true"]) {display:none!important;}
+
+#qm-compact ~ * [data-qm-project-heading], [data-qm-project-heading] {display:none!important;}
+
+main h1.heading-xl:has(> button[aria-haspopup="dialog"] > span.block.truncate) {display:none!important;}
